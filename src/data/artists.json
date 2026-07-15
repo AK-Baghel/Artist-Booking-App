@@ -8,17 +8,22 @@
     "rating": 4.0,
     "image": "https://images.bhaskarassets.com/web2images/1884/2025/01/24/1669538406-arijit-singh1672307913_1737718636.jpg",
     "gallery": [
-      "https://picsum.photos/seed/artist1a/800/600",
-      "https://picsum.photos/seed/artist1b/800/600",
-      "https://picsum.photos/seed/artist1c/800/600"
+      "https://images.bhaskarassets.com/web2images/1884/2025/01/24/1669538406-arijit-singh1672307913_1737718636.jpg",
+      "https://static.toiimg.com/thumb/msid-91352401,width-400,resizemode-4/91352401.jpg",
+      "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202312/arijit-singh-154736299-3x4.jpg?VersionId=NM0yKwKNAmhCsE9U62SmX.JJXFKX6v28",
+      "https://i.scdn.co/image/ab67616100005174adfb0b2df04b77e43b5f7375"
     ],
     "bio": "Arijit Sharma is a professional singer available for weddings, corporate events and private parties.",
     "videos": [
-      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+      "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "https://www.youtube.com/embed/3JZ_D3ELwOQ",
+      "https://www.youtube.com/embed/L_jWHffIx5E",
+      "https://www.youtube.com/embed/9bZkp7q19f0"
     ],
     "bookedDates": [
-      "2026-07-10",
-      "2026-07-20"
+      "2026-07-20",
+      "2026-07-24",
+      "2026-07-26"
     ],
     "reviews": [
       {
@@ -32,6 +37,24 @@
         "userName": "Priya",
         "rating": 4,
         "comment": "Very professional."
+      },
+      {
+        "id": 3,
+        "userName": "Amit",
+        "rating": 5,
+        "comment": "Highly recommended."
+      },
+      {
+        "id": 4,
+        "userName": "Sneha",
+        "rating": 4,
+        "comment": "Great experience."
+      },
+      {
+        "id": 5,
+        "userName": "Rohit",
+        "rating": 5,
+        "comment": "Fantastic voice."
       }
     ]
   },

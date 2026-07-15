@@ -1,6 +1,7 @@
 import type { Artist } from "../../../types/artist";
 import Button from "../../common/Button";
 import { FaStar, FaMapMarkerAlt } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 interface ArtistCardProps {
   artist: Artist;
@@ -36,9 +37,11 @@ const ArtistCard = ({ artist }: ArtistCardProps) => {
           ₹ {artist.startingPrice.toLocaleString()} onwards
         </p>
 
-        <Button className="w-full">
-          View Profile
-        </Button>
+        <Link to={`/artist/${artist.id}`}>
+          <Button className="w-full">
+            View Profile
+          </Button>
+        </Link>
       </div>
     </div>
   );
