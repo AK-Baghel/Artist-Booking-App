@@ -1,0 +1,1262 @@
+[
+  {
+    "id": 1,
+    "name": "Arijit Sharma",
+    "category": "Singer",
+    "city": "Delhi",
+    "startingPrice": 8000,
+    "rating": 4.0,
+    "image": "https://images.bhaskarassets.com/web2images/1884/2025/01/24/1669538406-arijit-singh1672307913_1737718636.jpg",
+    "gallery": [
+      "https://picsum.photos/seed/artist1a/800/600",
+      "https://picsum.photos/seed/artist1b/800/600",
+      "https://picsum.photos/seed/artist1c/800/600"
+    ],
+    "bio": "Arijit Sharma is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-10",
+      "2026-07-20"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Riya Mehta",
+    "category": "Dancer",
+    "city": "Mumbai",
+    "startingPrice": 12000,
+    "rating": 4.1,
+    "image": "https://picsum.photos/seed/artist2/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist2a/800/600",
+      "https://picsum.photos/seed/artist2b/800/600",
+      "https://picsum.photos/seed/artist2c/800/600"
+    ],
+    "bio": "Riya Mehta is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-11",
+      "2026-07-21"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kabir Verma",
+    "category": "DJ",
+    "city": "Bangalore",
+    "startingPrice": 15000,
+    "rating": 4.2,
+    "image": "https://picsum.photos/seed/artist3/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist3a/800/600",
+      "https://picsum.photos/seed/artist3b/800/600",
+      "https://picsum.photos/seed/artist3c/800/600"
+    ],
+    "bio": "Kabir Verma is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-12",
+      "2026-07-22"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ananya Kapoor",
+    "category": "Comedian",
+    "city": "Jaipur",
+    "startingPrice": 18000,
+    "rating": 4.3,
+    "image": "https://picsum.photos/seed/artist4/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist4a/800/600",
+      "https://picsum.photos/seed/artist4b/800/600",
+      "https://picsum.photos/seed/artist4c/800/600"
+    ],
+    "bio": "Ananya Kapoor is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-13",
+      "2026-07-23"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Rohan Malhotra",
+    "category": "Band",
+    "city": "Chandigarh",
+    "startingPrice": 22000,
+    "rating": 4.4,
+    "image": "https://picsum.photos/seed/artist5/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist5a/800/600",
+      "https://picsum.photos/seed/artist5b/800/600",
+      "https://picsum.photos/seed/artist5c/800/600"
+    ],
+    "bio": "Rohan Malhotra is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-14",
+      "2026-07-24"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Neha Arora",
+    "category": "Anchor",
+    "city": "Delhi",
+    "startingPrice": 25000,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/artist6/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist6a/800/600",
+      "https://picsum.photos/seed/artist6b/800/600",
+      "https://picsum.photos/seed/artist6c/800/600"
+    ],
+    "bio": "Neha Arora is a professional anchor available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-15",
+      "2026-07-25"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Aman Khanna",
+    "category": "Singer",
+    "city": "Mumbai",
+    "startingPrice": 30000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/artist7/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist7a/800/600",
+      "https://picsum.photos/seed/artist7b/800/600",
+      "https://picsum.photos/seed/artist7c/800/600"
+    ],
+    "bio": "Aman Khanna is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-16",
+      "2026-07-26"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Simran Gill",
+    "category": "Dancer",
+    "city": "Bangalore",
+    "startingPrice": 35000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/artist8/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist8a/800/600",
+      "https://picsum.photos/seed/artist8b/800/600",
+      "https://picsum.photos/seed/artist8c/800/600"
+    ],
+    "bio": "Simran Gill is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-17",
+      "2026-07-27"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Karan Joshi",
+    "category": "DJ",
+    "city": "Jaipur",
+    "startingPrice": 40000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/seed/artist9/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist9a/800/600",
+      "https://picsum.photos/seed/artist9b/800/600",
+      "https://picsum.photos/seed/artist9c/800/600"
+    ],
+    "bio": "Karan Joshi is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-18",
+      "2026-07-20"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Ishita Singh",
+    "category": "Comedian",
+    "city": "Chandigarh",
+    "startingPrice": 50000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/seed/artist10/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist10a/800/600",
+      "https://picsum.photos/seed/artist10b/800/600",
+      "https://picsum.photos/seed/artist10c/800/600"
+    ],
+    "bio": "Ishita Singh is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-19",
+      "2026-07-21"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Yash Chauhan",
+    "category": "Band",
+    "city": "Delhi",
+    "startingPrice": 65000,
+    "rating": 5.0,
+    "image": "https://picsum.photos/seed/artist11/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist11a/800/600",
+      "https://picsum.photos/seed/artist11b/800/600",
+      "https://picsum.photos/seed/artist11c/800/600"
+    ],
+    "bio": "Yash Chauhan is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-20",
+      "2026-07-22"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Meera Saini",
+    "category": "Anchor",
+    "city": "Mumbai",
+    "startingPrice": 8000,
+    "rating": 4.0,
+    "image": "https://picsum.photos/seed/artist12/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist12a/800/600",
+      "https://picsum.photos/seed/artist12b/800/600",
+      "https://picsum.photos/seed/artist12c/800/600"
+    ],
+    "bio": "Meera Saini is a professional anchor available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-21",
+      "2026-07-23"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Dev Bansal",
+    "category": "Singer",
+    "city": "Bangalore",
+    "startingPrice": 12000,
+    "rating": 4.1,
+    "image": "https://picsum.photos/seed/artist13/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist13a/800/600",
+      "https://picsum.photos/seed/artist13b/800/600",
+      "https://picsum.photos/seed/artist13c/800/600"
+    ],
+    "bio": "Dev Bansal is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-22",
+      "2026-07-24"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Pooja Nair",
+    "category": "Dancer",
+    "city": "Jaipur",
+    "startingPrice": 15000,
+    "rating": 4.2,
+    "image": "https://picsum.photos/seed/artist14/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist14a/800/600",
+      "https://picsum.photos/seed/artist14b/800/600",
+      "https://picsum.photos/seed/artist14c/800/600"
+    ],
+    "bio": "Pooja Nair is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-23",
+      "2026-07-25"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Harsh Vyas",
+    "category": "DJ",
+    "city": "Chandigarh",
+    "startingPrice": 18000,
+    "rating": 4.3,
+    "image": "https://picsum.photos/seed/artist15/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist15a/800/600",
+      "https://picsum.photos/seed/artist15b/800/600",
+      "https://picsum.photos/seed/artist15c/800/600"
+    ],
+    "bio": "Harsh Vyas is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-24",
+      "2026-07-26"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Nikita Rao",
+    "category": "Comedian",
+    "city": "Delhi",
+    "startingPrice": 22000,
+    "rating": 4.4,
+    "image": "https://picsum.photos/seed/artist16/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist16a/800/600",
+      "https://picsum.photos/seed/artist16b/800/600",
+      "https://picsum.photos/seed/artist16c/800/600"
+    ],
+    "bio": "Nikita Rao is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-10",
+      "2026-07-27"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Aditya Saxena",
+    "category": "Band",
+    "city": "Mumbai",
+    "startingPrice": 25000,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/artist17/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist17a/800/600",
+      "https://picsum.photos/seed/artist17b/800/600",
+      "https://picsum.photos/seed/artist17c/800/600"
+    ],
+    "bio": "Aditya Saxena is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-11",
+      "2026-07-20"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Sneha Jain",
+    "category": "Anchor",
+    "city": "Bangalore",
+    "startingPrice": 30000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/artist18/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist18a/800/600",
+      "https://picsum.photos/seed/artist18b/800/600",
+      "https://picsum.photos/seed/artist18c/800/600"
+    ],
+    "bio": "Sneha Jain is a professional anchor available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-12",
+      "2026-07-21"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Varun Tiwari",
+    "category": "Singer",
+    "city": "Jaipur",
+    "startingPrice": 35000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/artist19/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist19a/800/600",
+      "https://picsum.photos/seed/artist19b/800/600",
+      "https://picsum.photos/seed/artist19c/800/600"
+    ],
+    "bio": "Varun Tiwari is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-13",
+      "2026-07-22"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Kritika Sharma",
+    "category": "Dancer",
+    "city": "Chandigarh",
+    "startingPrice": 40000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/seed/artist20/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist20a/800/600",
+      "https://picsum.photos/seed/artist20b/800/600",
+      "https://picsum.photos/seed/artist20c/800/600"
+    ],
+    "bio": "Kritika Sharma is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-14",
+      "2026-07-23"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Rahul Oberoi",
+    "category": "DJ",
+    "city": "Delhi",
+    "startingPrice": 50000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/seed/artist21/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist21a/800/600",
+      "https://picsum.photos/seed/artist21b/800/600",
+      "https://picsum.photos/seed/artist21c/800/600"
+    ],
+    "bio": "Rahul Oberoi is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-15",
+      "2026-07-24"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Aisha Khan",
+    "category": "Comedian",
+    "city": "Mumbai",
+    "startingPrice": 65000,
+    "rating": 5.0,
+    "image": "https://picsum.photos/seed/artist22/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist22a/800/600",
+      "https://picsum.photos/seed/artist22b/800/600",
+      "https://picsum.photos/seed/artist22c/800/600"
+    ],
+    "bio": "Aisha Khan is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-16",
+      "2026-07-25"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Manav Gupta",
+    "category": "Band",
+    "city": "Bangalore",
+    "startingPrice": 8000,
+    "rating": 4.0,
+    "image": "https://picsum.photos/seed/artist23/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist23a/800/600",
+      "https://picsum.photos/seed/artist23b/800/600",
+      "https://picsum.photos/seed/artist23c/800/600"
+    ],
+    "bio": "Manav Gupta is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-17",
+      "2026-07-26"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Tanvi Bhatia",
+    "category": "Anchor",
+    "city": "Jaipur",
+    "startingPrice": 12000,
+    "rating": 4.1,
+    "image": "https://picsum.photos/seed/artist24/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist24a/800/600",
+      "https://picsum.photos/seed/artist24b/800/600",
+      "https://picsum.photos/seed/artist24c/800/600"
+    ],
+    "bio": "Tanvi Bhatia is a professional anchor available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-18",
+      "2026-07-27"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Sarthak Goel",
+    "category": "Singer",
+    "city": "Chandigarh",
+    "startingPrice": 15000,
+    "rating": 4.2,
+    "image": "https://picsum.photos/seed/artist25/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist25a/800/600",
+      "https://picsum.photos/seed/artist25b/800/600",
+      "https://picsum.photos/seed/artist25c/800/600"
+    ],
+    "bio": "Sarthak Goel is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-19",
+      "2026-07-20"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Priya Sethi",
+    "category": "Dancer",
+    "city": "Delhi",
+    "startingPrice": 18000,
+    "rating": 4.3,
+    "image": "https://picsum.photos/seed/artist26/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist26a/800/600",
+      "https://picsum.photos/seed/artist26b/800/600",
+      "https://picsum.photos/seed/artist26c/800/600"
+    ],
+    "bio": "Priya Sethi is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-20",
+      "2026-07-21"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Arnav Mishra",
+    "category": "DJ",
+    "city": "Mumbai",
+    "startingPrice": 22000,
+    "rating": 4.4,
+    "image": "https://picsum.photos/seed/artist27/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist27a/800/600",
+      "https://picsum.photos/seed/artist27b/800/600",
+      "https://picsum.photos/seed/artist27c/800/600"
+    ],
+    "bio": "Arnav Mishra is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-21",
+      "2026-07-22"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Diya Kapoor",
+    "category": "Comedian",
+    "city": "Bangalore",
+    "startingPrice": 25000,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/artist28/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist28a/800/600",
+      "https://picsum.photos/seed/artist28b/800/600",
+      "https://picsum.photos/seed/artist28c/800/600"
+    ],
+    "bio": "Diya Kapoor is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-22",
+      "2026-07-23"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Vivaan Sharma",
+    "category": "Band",
+    "city": "Jaipur",
+    "startingPrice": 30000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/artist29/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist29a/800/600",
+      "https://picsum.photos/seed/artist29b/800/600",
+      "https://picsum.photos/seed/artist29c/800/600"
+    ],
+    "bio": "Vivaan Sharma is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-23",
+      "2026-07-24"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Sara Malhotra",
+    "category": "Anchor",
+    "city": "Chandigarh",
+    "startingPrice": 35000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/artist30/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist30a/800/600",
+      "https://picsum.photos/seed/artist30b/800/600",
+      "https://picsum.photos/seed/artist30c/800/600"
+    ],
+    "bio": "Sara Malhotra is a professional anchor available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-24",
+      "2026-07-25"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Akash Yadav",
+    "category": "Singer",
+    "city": "Delhi",
+    "startingPrice": 40000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/seed/artist31/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist31a/800/600",
+      "https://picsum.photos/seed/artist31b/800/600",
+      "https://picsum.photos/seed/artist31c/800/600"
+    ],
+    "bio": "Akash Yadav is a professional singer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-10",
+      "2026-07-26"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Muskan Jain",
+    "category": "Dancer",
+    "city": "Mumbai",
+    "startingPrice": 50000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/seed/artist32/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist32a/800/600",
+      "https://picsum.photos/seed/artist32b/800/600",
+      "https://picsum.photos/seed/artist32c/800/600"
+    ],
+    "bio": "Muskan Jain is a professional dancer available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-11",
+      "2026-07-27"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Parth Arora",
+    "category": "DJ",
+    "city": "Bangalore",
+    "startingPrice": 65000,
+    "rating": 5.0,
+    "image": "https://picsum.photos/seed/artist33/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist33a/800/600",
+      "https://picsum.photos/seed/artist33b/800/600",
+      "https://picsum.photos/seed/artist33c/800/600"
+    ],
+    "bio": "Parth Arora is a professional dj available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-12",
+      "2026-07-20"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Ira Sharma",
+    "category": "Comedian",
+    "city": "Jaipur",
+    "startingPrice": 8000,
+    "rating": 4.0,
+    "image": "https://picsum.photos/seed/artist34/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist34a/800/600",
+      "https://picsum.photos/seed/artist34b/800/600",
+      "https://picsum.photos/seed/artist34c/800/600"
+    ],
+    "bio": "Ira Sharma is a professional comedian available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-13",
+      "2026-07-21"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Ritik Khurana",
+    "category": "Band",
+    "city": "Chandigarh",
+    "startingPrice": 12000,
+    "rating": 4.1,
+    "image": "https://picsum.photos/seed/artist35/600/600",
+    "gallery": [
+      "https://picsum.photos/seed/artist35a/800/600",
+      "https://picsum.photos/seed/artist35b/800/600",
+      "https://picsum.photos/seed/artist35c/800/600"
+    ],
+    "bio": "Ritik Khurana is a professional band available for weddings, corporate events and private parties.",
+    "videos": [
+      "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    ],
+    "bookedDates": [
+      "2026-07-14",
+      "2026-07-22"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "userName": "Rahul",
+        "rating": 5,
+        "comment": "Amazing performance."
+      },
+      {
+        "id": 2,
+        "userName": "Priya",
+        "rating": 4,
+        "comment": "Very professional."
+      }
+    ]
+  }
+]
