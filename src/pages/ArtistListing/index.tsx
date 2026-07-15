@@ -6,9 +6,12 @@ import { useState, useEffect } from "react";
 import SearchBar from "../../components/artist/SearchBar";
 import ArtistCard from "../../components/artist/ArtistCard";
 import ArtistCardSkeleton from "../../components/artist/ArtistCardSkeleton";
+import EmptyState from "../../components/common/EmptyState";
+import Filters from "../../components/artist/Filters";
 
 import type { Artist } from "../../types/artist";
 import { fetchArtists } from "../../services/artistService";
+import Pagination from "../../components/artist/Pagination";
 
 const ArtistListing = () => {
   const [search, setSearch] = useState("");
@@ -16,6 +19,14 @@ const ArtistListing = () => {
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+
+  const [selectedCity, setSelectedCity] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState("");
+  const [selectedPrice, setSelectedPrice] = useState("");
+  const [sortBy, setSortBy] = useState("");
+
+  const [currentPage, setCurrentPage] = useState(1);
+  const artistsPerPage = 8;
 
   const getArtists = async () => {
       try {
@@ -35,21 +46,87 @@ const ArtistListing = () => {
     useEffect(() => {
       getArtists();
     }, []);
-//   const dummyArtist = {
-//   id: 1,
-//   name: "Arijit Sharma",
-//   category: "Singer",
-//   city: "Delhi",
-//   startingPrice: 25000,
-//   rating: 4.8,
-//   image: "https://picsum.photos/seed/artist1/600/600",
-//   gallery: [],
-//   bio: "Professional live singer.",
-//   videos: [],
-//   bookedDates: [],
-//   reviews: [],
-// };
-  
+
+    useEffect(() => {
+      setCurrentPage(1);
+    }, [search, selectedCity, selectedCategory, selectedPrice, sortBy]);
+
+    const filteredArtists = artists.filter((artist) => {
+
+      const matchesSearch =
+        artist.name.toLowerCase().includes(search.toLowerCase()) ||
+        artist.category.toLowerCase().includes(search.toLowerCase());
+
+      const matchesCity =
+        selectedCity === "" || artist.city === selectedCity;
+
+      const matchesCategory =
+        selectedCategory === "" ||
+        artist.category === selectedCategory;
+
+      let matchesPrice = true;
+
+      if (selectedPrice === "under15000") {
+        matchesPrice = artist.startingPrice < 15000;
+      } else if (selectedPrice === "15000to30000") {
+        matchesPrice =
+          artist.startingPrice >= 15000 &&
+          artist.startingPrice <= 30000;
+      } else if (selectedPrice === "30001to50000") {
+        matchesPrice =
+          artist.startingPrice > 30000 &&
+          artist.startingPrice <= 50000;
+      } else if (selectedPrice === "above50000") {
+        matchesPrice = artist.startingPrice > 50000;
+      }
+
+
+      return (
+        matchesSearch &&
+        matchesCity &&
+        matchesCategory &&
+        matchesPrice
+      );
+    });
+
+    const sortedArtists = [...filteredArtists];
+
+      if (sortBy === "priceLowToHigh") {
+        sortedArtists.sort(
+          (a, b) => a.startingPrice - b.startingPrice
+        );
+      }
+
+      if (sortBy === "priceHighToLow") {
+        sortedArtists.sort(
+          (a, b) => b.startingPrice - a.startingPrice
+        );
+      }
+
+      if (sortBy === "ratingLowToHigh") {
+        sortedArtists.sort(
+          (a, b) => a.rating - b.rating
+        );
+      }
+
+      if (sortBy === "ratingHighToLow") {
+        sortedArtists.sort(
+          (a, b) => b.rating - a.rating
+        );
+      }
+
+
+      const totalPages = Math.ceil(
+        sortedArtists.length / artistsPerPage
+      );
+
+      const startIndex = (currentPage - 1) * artistsPerPage;
+
+      const paginatedArtists = sortedArtists.slice(
+        startIndex,
+        startIndex + artistsPerPage
+      );
+
   if (error) {
     return <p className="p-10 text-center text-red-500">{error}</p>;
   }
@@ -73,40 +150,56 @@ const ArtistListing = () => {
           onChange={(event) => setSearch(event.target.value)}
         />
 
-{
-  loading ? (
-    <div className="min-h-screen bg-slate-950">
-        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {Array.from({ length: 8 }).map((_, index) => (
-            <ArtistCardSkeleton key={index} />
-          ))}
-        </div>
-      </div>
-  ) : (
- <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {artists.map((artist) => (
-            <ArtistCard
-              key={artist.id}
-              artist={artist}
-            />
-          ))}
-        </div>
-  )
-}
+        <Filters
+          city={selectedCity}
+          category={selectedCategory}
+          price={selectedPrice}
+          sortBy={sortBy}
+          onSortChange={setSortBy}
+          onCityChange={setSelectedCity}
+          onCategoryChange={setSelectedCategory}
+          onPriceChange={setSelectedPrice}
+        />
+
+        {
+          loading ? (
+            
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  {Array.from({ length: 8 }).map((_, index) => (
+                    <ArtistCardSkeleton key={index} />
+                  ))}
+                </div>
+          ) : (
+                <div className="min-h-screen bg-slate-950">
+
+                {paginatedArtists.length > 0 ? (
+                  
+                  <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                    {paginatedArtists.map((artist) => (
+                      <ArtistCard key={artist.id} artist={artist} />
+                    ))}
+                  </div>
+                ) : (
+                  <EmptyState
+                    title="No Artists Found"
+                    description="Try changing your search or filters."
+                  />
+                )}
+              </div>
+          )
+        }
        
+       {
+        paginatedArtists.length!=0 ? (
 
-{/* <div className="flex flex-wrap gap-9 ">
+          <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          onPageChange={setCurrentPage}
+        />
+        ) : ''
+       }
 
-        <ArtistCard artist={dummyArtist} />
-        <ArtistCard artist={dummyArtist} />
-        <ArtistCard artist={dummyArtist} />
-</div> */}
-
-        {/* Filters */}
-
-        {/* Artist Grid */}
-
-        {/* Pagination */}
       </div>
     </div>
   );
