@@ -54,12 +54,13 @@ const ContactDetailsForm = ({
         className="space-y-6"
     >
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-medium" htmlFor="name">
           Full Name
         </label>
 
         <input
             type="text"
+            id="name"
                 placeholder="Enter your full name"
                 className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3"
                 {...register("name", {
@@ -78,12 +79,13 @@ const ContactDetailsForm = ({
       </div>
 
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-medium" htmlFor="email">
           Email
         </label>
 
         <input
             type="email"
+            id='email'
             placeholder="Enter your email"
             className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3"
             {...register("email", {
@@ -104,12 +106,13 @@ const ContactDetailsForm = ({
       </div>
 
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-medium" htmlFor="phone">
           Phone Number
         </label>
 
         <input
             type="tel"
+            id='phone'
             placeholder="Enter your phone number"
             className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3"
             {...register("phone", {

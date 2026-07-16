@@ -77,12 +77,13 @@ const EventDetailsForm = ({
       </div>
 
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-medium"  htmlFor="city">
           Event City
         </label>
 
         <input
             type="text"
+            id="city"
             placeholder="Enter event city"
             className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3"
             {...register("city", {
@@ -101,12 +102,13 @@ const EventDetailsForm = ({
       </div>
 
       <div>
-        <label className="mb-2 block text-sm font-medium">
+        <label className="mb-2 block text-sm font-medium" htmlFor="audienceSize">
           Expected Audience Size
         </label>
 
         <input
             type="number"
+            id="audienceSize"
             placeholder="Enter audience size"
             className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3"
             {...register("audienceSize", {
