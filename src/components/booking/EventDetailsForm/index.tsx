@@ -130,7 +130,7 @@ const EventDetailsForm = ({
       <div className="flex justify-end">
         <button
             type="submit"
-            className="rounded-lg bg-violet-600 px-6 py-3 text-white"
+            className="rounded-lg bg-violet-600 px-6 py-3 hover:bg-violet-700 text-white"
             >
             Next
             </button>

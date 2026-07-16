@@ -134,14 +134,14 @@ const ContactDetailsForm = ({
       <div className="flex justify-between">
         <button
           onClick={onBack}
-          className="rounded-lg border border-slate-700 px-6 py-3"
+          className="rounded-lg border border-slate-700 bg-slate-900 hover:bg-slate-800 px-6 py-3"
         >
           Back
         </button>
 
         <button
             type="submit"
-            className="rounded-lg bg-violet-600 px-6 py-3 text-white"
+            className="rounded-lg bg-violet-600 px-6 py-3 text-white hover:bg-violet-700"
             >
             Next
         </button>

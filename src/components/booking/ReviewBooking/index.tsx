@@ -83,14 +83,14 @@ const ReviewBooking = ({
       <div className="mt-8 flex justify-between">
         <button
           onClick={onBack}
-          className="rounded-lg border border-slate-700 px-6 py-3"
+          className="rounded-lg border border-slate-700 bg-slate-900 hover:bg-slate-800 px-6 py-3"
         >
           Back
         </button>
 
         <button
           onClick={onConfirm}
-          className="rounded-lg bg-violet-600 px-6 py-3 text-white"
+          className="rounded-lg bg-violet-600 hover:bg-violet-700 px-6 py-3 text-white"
         >
           Confirm Booking
         </button>
