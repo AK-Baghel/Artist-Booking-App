@@ -9,6 +9,7 @@ import Reviews from "../../components/artist/Reviews";
 import Videos from "../../components/artist/Videos";
 import AvailabilityCalendar from "../../components/artist/AvailabilityCalendar";
 import PriceEstimator from "../../components/artist/PriceEstimator";
+import { getBookedDates } from "../../services/bookingService";
 
 const ArtistDetails = () => {
   const { id } = useParams();
@@ -19,6 +20,7 @@ const ArtistDetails = () => {
 
   const [selectedDate, setSelectedDate] = useState<Date>();
   const [eventType, setEventType] = useState("");
+
 
   const getArtist = async () => {
   try {
@@ -45,8 +47,6 @@ const ArtistDetails = () => {
       getArtist();
     }, [id]);
 
-
-
     if (loading) {
       return (
         <div className="flex min-h-screen items-center justify-center bg-slate-950 text-white">
@@ -66,6 +66,17 @@ const ArtistDetails = () => {
     if (!artist) {
       return null;
     }
+
+  const localBookedDates = getBookedDates()[artist.id] || [];
+
+  
+    const allBookedDates = [
+      ...new Set([
+        ...artist.bookedDates,
+        ...localBookedDates,
+      ]),
+    ];
+
 
   return (
     <div className="min-h-screen bg-slate-950 text-white">
@@ -99,13 +110,14 @@ const ArtistDetails = () => {
 
   <div className="grid gap-8 lg:grid-cols-2">
     <AvailabilityCalendar
-      bookedDates={artist.bookedDates}
+      bookedDates={allBookedDates}
       selectedDate={selectedDate}
       onDateSelect={setSelectedDate}
     />
 
     <PriceEstimator
       basePrice={artist.startingPrice}
+      artistName={artist.name}
       selectedDate={selectedDate}
       eventType={eventType}
       onEventTypeChange={setEventType}

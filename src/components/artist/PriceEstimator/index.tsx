@@ -7,6 +7,7 @@ interface PriceEstimatorProps {
   selectedDate?: Date;
   eventType: string;
   artistId: number;
+  artistName: string;
   onEventTypeChange: (value: string) => void;
 }
 
@@ -15,6 +16,7 @@ const PriceEstimator = ({
   selectedDate,
   eventType,
   artistId,
+  artistName,
   onEventTypeChange,
 }: PriceEstimatorProps) => {
   const estimatedPrice = calculateEstimatedPrice(
@@ -23,8 +25,8 @@ const PriceEstimator = ({
     selectedDate
   );
 
-  const navigate = useNavigate();
 
+  const navigate = useNavigate();
   return (
     <div className="rounded-xl border border-slate-700 bg-slate-900 p-6">
       <h2 className="text-2xl font-bold">
@@ -95,6 +97,7 @@ const PriceEstimator = ({
   onClick={() =>
     navigate(`/book/${artistId}`, {
       state: {
+        artistName,
         selectedDate,
         eventType,
         estimatedPrice,
